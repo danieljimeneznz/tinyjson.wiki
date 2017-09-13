@@ -1,0 +1,6 @@
+- Optimizing code for Atmel: http://www.atmel.com/images/doc8453.pdf
+- Importing the library into another project: https://arduino.stackexchange.com/questions/21980/atmel-studio-7-my-own-libraries
+- Storing data in EEPROM: http://www.avrfreaks.net/forum/tut-c-using-eeprom-memory-avr-gcc?page=all
+- ASCII Chart: http://www.ascii.cl/
+- AVR string.h library Functions: http://www.nongnu.org/avr-libc/user-manual/group__avr__string.html#gaff88adec2ad0446259766197ec3863de
+- strtok example: http://en.cppreference.com/w/cpp/string/byte/strtok
