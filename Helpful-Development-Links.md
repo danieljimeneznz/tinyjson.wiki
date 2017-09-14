@@ -4,3 +4,4 @@
 - ASCII Chart: http://www.ascii.cl/
 - AVR string.h library Functions: http://www.nongnu.org/avr-libc/user-manual/group__avr__string.html#gaff88adec2ad0446259766197ec3863de
 - strtok example: http://en.cppreference.com/w/cpp/string/byte/strtok
+- string-constant char errors: https://arduino.stackexchange.com/questions/13429/deprecated-conversion-from-string-constant-to-char
