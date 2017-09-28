@@ -8,3 +8,4 @@
 - Makefile Example: https://github.com/embecosm/winavr/blob/master/Mfile/data/makefile_template.unix
 - travis-ci avr: https://github.com/willglynn/travis-avr-gcc/blob/master/.travis.yml
 - travis release tagging: http://szagurskii.com/blog/how-to-deploy-apk-to-github-releases-with-travis-ci/
+- AVR GCC Device list: https://gcc.gnu.org/onlinedocs/gcc/AVR-Options.html
